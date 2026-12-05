@@ -11,6 +11,6 @@
 5. 解析好的题库在 `output` 文件夹
 6. 基础设置在 `main.py`
 
-## 注意
+## 说明
 
 这个仓库只包含代码实现，解析好的题库在这个仓库：https://github.com/Tuning-Luna/chaoxing-quiz-html-parser-files
