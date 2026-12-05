@@ -13,4 +13,4 @@
 
 ## 注意
 
-这个仓库只包含代码实现，具体爬虫好的题库在这个仓库：
+这个仓库只包含代码实现，解析好的题库在这个仓库：https://github.com/Tuning-Luna/chaoxing-quiz-html-parser-files
